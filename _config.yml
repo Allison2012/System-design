@@ -1,0 +1,50 @@
+# Site settings
+description: "System Design - Exploring scalable system architectures, distributed systems, and design patterns for technical interviews"
+baseurl: "/blog_system_design" # the subpath of your site, e.g. /blog_system_design
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+show_excerpts: true
+future: true  # Show future-dated posts
+
+# Permalinks for posts (baseurl is automatically prepended)
+permalink: /:year/:month/:day/:title/
+
+# Pagination
+paginate: 10
+paginate_path: "/blog_system_design/posts/page:num/"
+
+# Defaults
+defaults:
+  - scope:
+      path: "_posts"
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-paginate
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+
+# Navigation
+header_pages:
+  - about.md
